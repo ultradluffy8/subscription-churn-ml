@@ -1,0 +1,117 @@
+{
+  "selected_model": "v4_histgb_tuned",
+  "train_rows": 12000,
+  "test_rows": 3000,
+  "churn_rate_pct": 22.68,
+  "iterations": [
+    {
+      "model": "v1_logreg_baseline",
+      "cv_roc_auc": 0.8616,
+      "cv_pr_auc": 0.7082,
+      "cv_brier": 0.1113,
+      "test_roc_auc": 0.8697,
+      "test_pr_auc": 0.7043,
+      "test_brier": 0.1098
+    },
+    {
+      "model": "v2_logreg_fe",
+      "cv_roc_auc": 0.8674,
+      "cv_pr_auc": 0.7216,
+      "cv_brier": 0.1082,
+      "test_roc_auc": 0.8786,
+      "test_pr_auc": 0.7244,
+      "test_brier": 0.1059
+    },
+    {
+      "model": "v3_rf_balanced",
+      "cv_roc_auc": 0.8635,
+      "cv_pr_auc": 0.7125,
+      "cv_brier": 0.1345,
+      "test_roc_auc": 0.8763,
+      "test_pr_auc": 0.7178,
+      "test_brier": 0.1339
+    },
+    {
+      "model": "v4_histgb_tuned",
+      "cv_roc_auc": 0.8666,
+      "cv_pr_auc": 0.722,
+      "cv_brier": 0.1083,
+      "test_roc_auc": 0.8799,
+      "test_pr_auc": 0.7303,
+      "test_brier": 0.1049
+    }
+  ],
+  "unit_economics": {
+    "offer_cost": 40.0,
+    "save_rate": 0.35,
+    "retained_ltv": 420.0,
+    "analytical_breakeven_threshold": 0.2721
+  },
+  "threshold_eval_test": {
+    "optimal_threshold_oof": 0.275,
+    "optimal": {
+      "targeted": 866,
+      "tp": 504,
+      "fp": 362,
+      "precision": 0.582,
+      "recall": 0.7412,
+      "f1": 0.652,
+      "net_profit": 39448.0
+    },
+    "default_050": {
+      "targeted": 500,
+      "tp": 377,
+      "fp": 123,
+      "precision": 0.754,
+      "recall": 0.5544,
+      "f1": 0.639,
+      "net_profit": 35419.0
+    },
+    "target_all": {
+      "targeted": 3000,
+      "net_profit": -20040.0
+    }
+  },
+  "top_features_perm_auc": [
+    {
+      "feature": "logins_last_30d",
+      "importance_mean": 0.07007571627789046,
+      "importance_std": 0.005948157442540097
+    },
+    {
+      "feature": "contract_type",
+      "importance_mean": 0.055755229462474666,
+      "importance_std": 0.0037645602119696754
+    },
+    {
+      "feature": "failed_payments_6m",
+      "importance_mean": 0.03132457530425966,
+      "importance_std": 0.0024635623230115857
+    },
+    {
+      "feature": "tenure_months",
+      "importance_mean": 0.024960256085192756,
+      "importance_std": 0.0024028042553794716
+    },
+    {
+      "feature": "days_since_last_login",
+      "importance_mean": 0.02487880324543614,
+      "importance_std": 0.0023181961950910976
+    },
+    {
+      "feature": "support_tickets_90d",
+      "importance_mean": 0.023515656693711962,
+      "importance_std": 0.0023164040452403637
+    },
+    {
+      "feature": "logins_prev_30d",
+      "importance_mean": 0.014369548681541578,
+      "importance_std": 0.0027286337408017206
+    },
+    {
+      "feature": "nps_score",
+      "importance_mean": 0.005696057302231272,
+      "importance_std": 0.0007670402769857419
+    }
+  ]
+}
